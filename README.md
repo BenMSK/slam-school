@@ -186,3 +186,7 @@ ambiguities in the book and say so in the lesson. They are the agents' readings 
 - A few widget labels stay English on purpose because the code uses them as lookup keys (the Harris widget's
   Flat / Edge / Corner in Week 11, the scene-graph node names in Week 22, the feature-axis names in Week 23), and the
   lessons quote them the same way.
+
+## License
+
+[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) (`LICENSE`): free to view, share and adapt for non-commercial purposes with attribution; adaptations must use the same license. Commercial use is not permitted. Third-party material (papers, figures, quoted text) keeps its original copyright and license.
